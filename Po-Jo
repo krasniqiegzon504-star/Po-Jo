@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title> Du me tvet diqka💖</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: #ffe6eb;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow: hidden;
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 26px;
+  color: #c9184a;
+}
+
+img {
+  width: 220px;
+  margin: 20px 0;
+}
+
+#yes {
+  font-size: 22px;
+  padding: 14px 34px;
+  border: none;
+  border-radius: 14px;
+  background: #ff4d6d;
+  color: white;
+}
+
+#no {
+  position: absolute;
+  font-size: 18px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 14px;
+  background: #adb5bd;
+  color: black;
+}
+</style>
+</head>
+
+<body>
+
+<h2>A vje neser me t1:30? </h2>
+
+<img src="https://media.giphy.com/media/26FLdmIp6wJr91JAI/giphy.gif" alt="love">
+
+<br><br>
+<button id="yes">PO 🫶</button>
+<button id="no">JO 🦭</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+function moveNo() {
+  const padding = 20;
+  const maxX = window.innerWidth - noBtn.offsetWidth - padding;
+  const maxY = window.innerHeight - noBtn.offsetHeight - padding;
+
+  const x = Math.random() * maxX;
+  const y = Math.random() * maxY;
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+}
+
+// vetëm TOUCH (telefon)
+noBtn.addEventListener("touchstart", moveNo);
+
+document.getElementById("yes").addEventListener("click", () => {
+  document.body.innerHTML = `
+    <h1 style="margin-top:80px;color:#c9184a;">💞 E kom dit mer bab! 💞</h1>
+    <p>Shihum neser😘</p>
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="240">
+  `;
+});
+</script>
+
+</body>
+</html>
